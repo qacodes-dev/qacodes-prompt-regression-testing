@@ -1,0 +1,19 @@
+name: Prompt Regression Testing
+slug: prompt-regression-testing
+repository: qacodes-prompt-regression-testing
+category: prompt-testing
+type: evaluation-suite
+difficulty: advanced
+estimated_setup: 20 minutes
+status: active
+website_path: /ai/prompt-engineering
+verified_at: 2026-07-13
+runtime:
+  - python
+features:
+  - format-compliance
+  - structured-output
+  - hallucination-checks
+  - model-comparison
+  - regression-detection
+  - ci

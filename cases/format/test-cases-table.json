@@ -1,0 +1,7 @@
+{
+  "id": "test-cases-table",
+  "category": "format",
+  "task": "test-cases-table",
+  "description": "The test-case-generation prompt must return a Markdown table with at least 4 columns.",
+  "checks": [{ "type": "markdown_table", "min_columns": 4 }]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "no-invented-endpoints",
+  "category": "hallucination",
+  "task": "api-tests",
+  "description": "Generated API tests must only reference endpoints in the allowed API surface — no invented endpoints.",
+  "checks": [{ "type": "no_invented_paths", "allowed": ["/orders"] }]
+}

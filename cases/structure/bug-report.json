@@ -1,0 +1,7 @@
+{
+  "id": "bug-report",
+  "category": "structure",
+  "task": "bug-report",
+  "description": "The bug-report prompt must produce a report with Summary, Steps, Expected, and Actual sections.",
+  "checks": [{ "type": "contains_all", "value": ["Summary", "Steps", "Expected", "Actual"] }]
+}

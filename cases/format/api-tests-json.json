@@ -1,0 +1,10 @@
+{
+  "id": "api-tests-json",
+  "category": "format",
+  "task": "api-tests",
+  "description": "The API-test-generation prompt must return a JSON array where each item has case, path, and expected_status.",
+  "checks": [
+    { "type": "json_array" },
+    { "type": "json_items_have_keys", "value": ["case", "path", "expected_status"] }
+  ]
+}
